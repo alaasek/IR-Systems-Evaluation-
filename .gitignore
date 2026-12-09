@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyd
+
+# Virtual environments
+.venv/
+venv/
+ri_env/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+
+# System
+.DS_Store
+Thumbs.db
+
+# Raw MEDLINE datasets
+data/
+med/
+
+# Course document
+LAB5.pdf
